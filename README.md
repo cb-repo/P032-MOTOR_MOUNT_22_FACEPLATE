@@ -2,12 +2,10 @@
 
 <img src="assets/MotorMountFaceplateBoth-v1.0.jpg" width="400"> 
 
-
-
 Each faceplate is designed to easily and rigidly panel mount a single 22 motor to your desired chassis using the 4x M3 PEMs on each corner. 
 This product was orignially designed for beetle weight combat robotics but is suitable as a sustitute mount for any application using these motors. 
 
-This is a [New Zealand](https://www.google.co.nz/maps/place/Christchurch+New+Zealand) product developed by [cb-technology](https://www.cb-technology.co.nz/), Connor Benton.
+Developed, assembled, and tested in [Christchurch, New Zealand](https://www.google.co.nz/maps/place/Christchurch+New+Zealand), by Connor Benton.
 
 #### Variant: 0degree
 
@@ -28,4 +26,8 @@ This is a [New Zealand](https://www.google.co.nz/maps/place/Christchurch+New+Zea
 - **Dimensions (Hole Centers):** 25 x 15mm
 - **Weight:** 3g each
 - **Material:** FR4 (Fiberglass)
-- **Included in Package:** 2x Faceplates, 4x M2x4 cap head screws
+
+## PACKAGE INCLUDES
+
+- 2x 22mm MOTOR FACEPLATE MOUNT
+- 4x M2x4 for Mounting 22mm Motor
